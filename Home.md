@@ -60,7 +60,7 @@ You can jump in anywhere without needing to read everything else first.
 ## Start Here
 
 - **FPS Isn’t the Boss**  
-  *Why Some PS2 Games Run at 25… or Even 15 FPS — and Are Still Playable*
+  *[What PS2 Emulation Actually Needs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/What-PS2-Emulation-Actually-Needs)*
 
 Additional articles will be listed here as the blog grows.
 
