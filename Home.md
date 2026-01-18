@@ -91,7 +91,8 @@ What matters most is simple:
 
 **Every gamer loves a great game.**
 
-— Darkelf  
+— © Darkelf — Licensed under CC BY 4.0
+ 
 Darkelf Retro Lounge
 
 
