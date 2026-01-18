@@ -170,5 +170,5 @@ What matters most is something simpler:
 
 That shared enjoyment is what keeps these conversations — and this documentation — moving forward.
 
-Darkelf
+© Darkelf — Licensed under CC BY 4.0
 Darkelf Retro Lounge
