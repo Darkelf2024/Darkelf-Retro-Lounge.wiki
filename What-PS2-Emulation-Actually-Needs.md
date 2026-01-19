@@ -157,6 +157,12 @@ Behavior is the metric.**
 
 *This article explains historical and technical behavior observed on original PlayStation 2 hardware and modern emulation. It is not a performance guide.*
 
+### Terminology Note
+
+“Not hard-locked framerate” describes variable, load-dependent behavior within
+hardware timing constraints. It does not mean “unlocked framerate” in the modern,
+time-based engine sense.
+
 ---
 
 ## Ongoing Articles
