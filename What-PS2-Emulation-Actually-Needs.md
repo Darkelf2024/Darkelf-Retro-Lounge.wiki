@@ -1,6 +1,8 @@
 # FPS Isn’t the Boss  
 ### Why Some PS2 Games Run at 25… or Even 15 FPS — and Are Still Playable
 
+> **Published:** January 2026
+
 If you’ve spent any time around PlayStation 2 emulation discussions, you’ve probably heard this claim:
 
 > “If it’s not 50/50 or 60/60, it’s unplayable.”
