@@ -58,10 +58,9 @@ You can jump in anywhere without needing to read everything else first.
 ---
 
 ## Start Here
-
-- **FPS Isn’t the Boss**  
-  *[What PS2 Emulation Actually Needs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/What-PS2-Emulation-Actually-Needs)*
-  *[PC Handheld vs Retro Handheld: Different Tools, Different Jobs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/PC-Handheld-vs-Retro-Handheld:-Different-Tools,-Different-Jobs)*
+  
+- *[What PS2 Emulation Actually Needs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/What-PS2-Emulation-Actually-Needs)*
+- *[PC Handheld vs Retro Handheld: Different Tools, Different Jobs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/PC-Handheld-vs-Retro-Handheld:-Different-Tools,-Different-Jobs)*
 
 Additional articles will be listed here as the blog grows.
 
