@@ -191,3 +191,6 @@ Same love for games.
 
 ### Related Reading
 - **[[What PS2 Emulation Actually Needs]]** — why timing, pacing, and stability matter more than headline FPS numbers
+
+© Darkelf — Licensed under CC BY 4.0
+Darkelf Retro Lounge
