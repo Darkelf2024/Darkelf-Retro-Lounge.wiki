@@ -1,5 +1,4 @@
-# There Is No Single Correct Way to Enjoy Games  
-## And That’s Why the Settings Menu Exists
+# And That’s Why the Settings Menu Exists
 
 > **Published:** March 2026
 
