@@ -61,7 +61,7 @@ You can jump in anywhere without needing to read everything else first.
   
 - *[What PS2 Emulation Actually Needs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/What-PS2-Emulation-Actually-Needs)*
 - *[PC Handheld vs Retro Handheld: Different Tools, Different Jobs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/PC-Handheld-vs-Retro-Handheld:-Different-Tools,-Different-Jobs)*
-_*[There Is No Single Correct Way to Enjoy Games](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/There-Is-No-Single-Correct-Way-to-Enjoy-Games)*
+- *[There Is No Single Correct Way to Enjoy Games](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/There-Is-No-Single-Correct-Way-to-Enjoy-Games)*
 
 Additional articles will be listed here as the blog grows.
 
