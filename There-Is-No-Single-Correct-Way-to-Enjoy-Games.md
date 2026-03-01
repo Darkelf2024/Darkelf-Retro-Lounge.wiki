@@ -150,7 +150,7 @@ Same love for games.
 
 ### Related Reading
 - **[[What PS2 Emulation Actually Needs]]** — timing, pacing, and long-session stability  
-- **[[PC Handheld vs Retro Handheld]]** — understanding hardware intent and expectations
+- **[[PC Handheld vs Retro Handheld: Different Tools Different Jobs]]** — understanding hardware intent and expectations
 
 ---
 
