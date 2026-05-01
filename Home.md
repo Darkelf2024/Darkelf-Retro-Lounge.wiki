@@ -63,6 +63,7 @@ You can jump in anywhere without needing to read everything else first.
 - *[PC Handheld vs Retro Handheld: Different Tools, Different Jobs](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/PC-Handheld-vs-Retro-Handheld:-Different-Tools,-Different-Jobs)*
 - *[There Is No Single Correct Way to Enjoy Games](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/There-Is-No-Single-Correct-Way-to-Enjoy-Games)*
 - *[The April Fools' Slowdown](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/The-April-Fools'-Slowdown)*
+- *[The May Power Shift](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/%F0%9F%8E%AE-The-May-Power-Shift)*
 
 Additional articles will be listed here as the blog grows.
 
