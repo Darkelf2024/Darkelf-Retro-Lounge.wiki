@@ -1,5 +1,3 @@
-🎮 The June Acceleration
-
 NetherSX2, Open Handhelds, and the End of “Good Enough”
 
 Published: June 2026
