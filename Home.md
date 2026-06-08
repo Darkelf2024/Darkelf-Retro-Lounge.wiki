@@ -65,7 +65,7 @@ You can jump in anywhere without needing to read everything else first.
 - *[The April Fools' Slowdown](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/The-April-Fools'-Slowdown)*
 - *[The May Power Shift](https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/%F0%9F%8E%AE-The-May-Power-Shift)*
 - *[The June Acceleration]
-
+(https://github.com/Darkelf2024/Darkelf-Retro-Lounge/wiki/%F0%9F%8E%AE-The-June-Acceleration)*
 
 Additional articles will be listed here as the blog grows.
 
